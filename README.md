@@ -1,29 +1,56 @@
-# Olá, eu sou o Rafael Emídio! 👋
+# 👋 Olá, eu sou o Rafael Emídio
 
-### 👨‍💻 Desenvolvedor Backend em constante evolução
-Sou um entusiasta de tecnologia focado em construir sistemas robustos e seguros. Recentemente, desenvolvi um sistema de gerenciamento escolar completo, onde foquei em solidificar meus conhecimentos em **MySQL** e na escrita de **código limpo (Clean Code)**, transformando scripts simples em uma aplicação estruturada.
+### 👨‍💻 Desenvolvedor Backend Python
 
----
+Focado em construção de APIs REST com autenticação, banco de dados e regras de negócio reais.
 
-### 🚀 No que estou trabalhando:
-- 🛠️ Aprimorando sistemas de CRUD e lógica de banco de dados com **Python**.
-- 📚 Iniciando estudos em **FastAPI** para criação de APIs modernas e rápidas.
-- 💾 Manipulação de dados com **JSON** e persistência segura.
+Recentemente desenvolvi uma API completa de gerenciamento de usuários e tarefas, com autenticação JWT, controle de acesso (admin/user) e deploy em produção.
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas:
+## 🚀 Projeto em destaque
+
+### 🔹 User Management API
+API REST com autenticação e autorização baseada em roles.
+
+- 🔐 JWT Authentication (OAuth2)
+- 👥 Controle de acesso (Admin vs User)
+- 🗄️ MySQL + SQLAlchemy 2.0
+- ⚙️ Arquitetura em camadas (routers, services, schemas)
+- 🌐 Deploy online
+
+👉 Acesse:  
+https://user-management-api-dco3.onrender.com/docs
+
+👉 Código:  
+https://github.com/rafaelemidiolopes/User-Management-API
+
+---
+
+## 🛠️ Tecnologias
+
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
 </p>
 
 ---
 
-### 📊 Estatísticas do GitHub:
+## 📈 Atualmente focado em
+
+- Construção de APIs com FastAPI
+- Autenticação e segurança (JWT, roles)
+- Banco de dados e modelagem relacional
+- Projetos práticos com deploy
+
+---
+
+## 📊 GitHub Stats
+
 <p align="left">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rafaelemidiolopes&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelemidiolopes&layout=compact&langs_count=7&theme=tokyonight"/>
@@ -31,15 +58,17 @@ Sou um entusiasta de tecnologia focado em construir sistemas robustos e seguros.
 
 ---
 
-### 🎹 Curiosidade "Exótica":
-Além das linhas de código, sou apaixonado pela complexidade da **música clássica**. Encontro muita semelhança entre a estrutura de uma partitura e a arquitetura de software. Meus favoritos incluem:
-- **Chopin** (pela sensibilidade técnica)
-- **Beethoven** (pela força lógica)
-- **Liszt e Rachmaninoff** (pelos desafios de execução)
+## 🧠 Fora do código
+
+Curto academia e música clássica — foco, consistência e disciplina fazem parte da minha rotina.
+
+Compositores favoritos:
+Chopin, Beethoven, Liszt, Rachmaninoff.
 
 ---
 
-### 📫 Vamos nos conectar?
+## 📫 Contato
+
 <p align="left">
   <a href="https://www.linkedin.com/in/rafaelemídio/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
