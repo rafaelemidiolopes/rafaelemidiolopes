@@ -52,8 +52,7 @@ https://github.com/rafaelemidiolopes/User-Management-API
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rafaelemidiolopes&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelemidiolopes&layout=compact&langs_count=7&theme=tokyonight"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rafaelemidiolopes&theme=tokyonight" />
 </p>
 
 ---
