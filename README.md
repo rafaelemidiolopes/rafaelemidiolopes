@@ -2,30 +2,36 @@
 
 ### 👨‍💻 Desenvolvedor Backend Python
 
-Focado em construção de APIs REST com autenticação, banco de dados e regras de negócio reais.
+Focado no desenvolvimento de APIs REST com autenticação via JWT, controle de acesso por roles (admin/user) e aplicação de regras de negócio em ambiente real.
 
 Recentemente desenvolvi uma API completa de gerenciamento de usuários e tarefas, com autenticação JWT, controle de acesso (admin/user) e deploy em produção.
+
+Atualmente atuando na área de logística e em transição para desenvolvimento backend.
 
 ---
 
 ## 🚀 Projeto em destaque
 
 ### 🔹 User Management API
-API REST com autenticação e autorização baseada em roles.
+API REST para gerenciamento de usuários e tarefas, com autenticação e controle de permissões.
 
-- 🔐 JWT Authentication (OAuth2)
+- 🔐 Autenticação e proteção de rotas com JWT (OAuth2)
 - 👥 Controle de acesso (Admin vs User)
 - 🗄️ MySQL + SQLAlchemy 2.0
 - ⚙️ Arquitetura em camadas (routers, services, schemas)
+- 🔒 Hash de senha para armazenamento seguro
 - 🌐 Deploy online
 
 👉 Acesse:  
-https://user-management-api-dco3.onrender.com/docs
+🔗 API Online -> https://user-management-api-awkr.onrender.com  
+📚 Documentação (Swagger) -> https://user-management-api-awkr.onrender.com/docs
 
 👉 Código:  
 https://github.com/rafaelemidiolopes/User-Management-API
 
+📌 Projeto desenvolvido com foco em boas práticas de backend, incluindo autenticação, organização em camadas e segurança de dados.
 ---
+
 
 ## 🛠️ Tecnologias
 
@@ -37,15 +43,6 @@ https://github.com/rafaelemidiolopes/User-Management-API
   <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
-
----
-
-## 📈 Atualmente focado em
-
-- Construção de APIs com FastAPI
-- Autenticação e segurança (JWT, roles)
-- Banco de dados e modelagem relacional
-- Projetos práticos com deploy
 
 ---
 
@@ -69,7 +66,7 @@ Chopin, Beethoven, Liszt, Rachmaninoff.
 ## 📫 Contato
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/rafaelemídio/" target="_blank">
+  <a href="https://www.linkedin.com/in/rafaelemidiolopes/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:rafaelemidio2006@gmail.com">
